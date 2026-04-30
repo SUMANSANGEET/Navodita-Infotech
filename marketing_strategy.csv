@@ -1,0 +1,8 @@
+Segment,Priority,Channel,Offer,KPI,Budget
+Champions,🔴 Highest,Email + App push,"VIP rewards, early access, referral bonus","Referral rate, repeat purchase rate",15% of total marketing budget
+Loyal Customers,🔴 High,Email + SMS,"Loyalty points, bundle discounts, exclusive newsletter","CLV growth, frequency increase",20% of total marketing budget
+Potential Loyalists,🟠 High,Email + Retargeting ads,"Loyalty program intro, personalised recs, free shipping","Repeat purchase rate, loyalty enrollment",18% of total marketing budget
+New Customers,🟠 Medium,Email onboarding series,"Welcome discount, product education, review request","Second purchase rate, NPS",12% of total marketing budget
+At-Risk,🟡 Urgent,Email + Paid retargeting,"15–20% win-back discount, feedback survey","Reactivation rate, churn reduction",20% of total marketing budget
+Hibernating,🟡 Medium,Low-cost email,"Reactivation offer, 'We miss you' campaign",Reactivation rate,8% of total marketing budget
+Lost Customers,⚪ Low,Email (suppression review),Last-chance offer → unsubscribe cleanup,Reactivation or list hygiene score,7% of total marketing budget

@@ -1,0 +1,8 @@
+Segment,customers,avg_recency,avg_freq,avg_monetary,avg_aov,total_rev,pct_customers,pct_revenue,total_rev_k
+Champions,2139,27.3,15.4,1168.9,77.2,2500323.7,24.5,57.1,2500.3
+Loyal Customers,2035,76.0,6.7,493.3,74.2,1003882.7,23.3,22.9,1003.9
+At-Risk,1066,251.7,5.4,415.0,76.7,442438.3,12.2,10.1,442.4
+Lost Customers,2116,404.6,1.4,85.2,61.3,180249.1,24.2,4.1,180.2
+Hibernating,746,210.8,1.9,191.4,109.2,142769.8,8.5,3.3,142.8
+New Customers,538,34.6,1.9,146.4,78.1,78748.8,6.2,1.8,78.7
+Potential Loyalists,94,108.9,2.6,319.9,125.3,30071.7,1.1,0.7,30.1
