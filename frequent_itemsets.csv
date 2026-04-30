@@ -1,0 +1,277 @@
+itemsets_str,support,length
+Bread,0.14544,1
+Milk,0.14472,1
+Butter,0.12588,1
+Beef,0.10924,1
+Banana,0.1084,1
+Rice,0.10832,1
+Cheese,0.10672,1
+Avocado,0.10572,1
+Sugar,0.105,1
+Biscuits,0.10408,1
+Nuts,0.0894,1
+Beer,0.08908,1
+Apple,0.08852,1
+Chocolate,0.08844,1
+Yogurt,0.08816,1
+Tea,0.08808,1
+Bacon,0.08764,1
+Flour,0.08764,1
+Tissue,0.08756,1
+Coffee,0.08752,1
+Chips,0.08744,1
+Chicken,0.08736,1
+Ketchup,0.08716,1
+Tomato,0.08696,1
+Croissant,0.08656,1
+Lettuce,0.08632,1
+Pasta,0.08616,1
+Salmon,0.08596,1
+Orange Juice,0.0858,1
+Mustard,0.0858,1
+Olive Oil,0.08564,1
+Detergent,0.0856,1
+Ice Cream,0.08532,1
+Waffles,0.08524,1
+Popcorn,0.0852,1
+Toothpaste,0.0844,1
+Wine,0.08436,1
+Soap,0.0842,1
+Bagel,0.06964,1
+Baguette,0.06884,1
+Soy Sauce,0.06868,1
+Salt,0.06856,1
+Hot Sauce,0.0684,1
+Frozen Veggies,0.0682,1
+Frozen Pizza,0.06804,1
+Cream,0.06764,1
+Muffin,0.06744,1
+Carrot,0.06736,1
+Mayonnaise,0.06712,1
+Shampoo,0.06672,1
+Sparkling Water,0.06668,1
+Turkey,0.06552,1
+"Bread, Butter",0.042,2
+"Butter, Milk",0.04016,2
+"Milk, Sugar",0.03904,2
+"Biscuits, Milk",0.03832,2
+"Avocado, Rice",0.03816,2
+"Bread, Cheese",0.03804,2
+"Bread, Milk",0.029,2
+"Croissant, Milk",0.02544,2
+"Cheese, Milk",0.02532,2
+"Milk, Tea",0.02504,2
+"Flour, Milk",0.02496,2
+"Bacon, Bread",0.02496,2
+"Coffee, Milk",0.02492,2
+"Bread, Mustard",0.02484,2
+"Bread, Wine",0.02452,2
+"Beef, Bread",0.02448,2
+"Butter, Cheese",0.02412,2
+"Bread, Ketchup",0.02388,2
+"Bacon, Butter",0.02372,2
+"Butter, Flour",0.0234,2
+"Butter, Sugar",0.02336,2
+"Apple, Banana",0.02336,2
+"Avocado, Lettuce",0.02332,2
+"Chicken, Rice",0.02332,2
+"Lettuce, Rice",0.02328,2
+"Banana, Orange Juice",0.02304,2
+"Banana, Yogurt",0.02288,2
+"Beef, Ketchup",0.02276,2
+Egg,0.02272,1
+"Chips, Nuts",0.02248,2
+Soya Sauce,0.02236,1
+"Beef, Pasta",0.02232,2
+"Sugar, Tea",0.02228,2
+"Beef, Olive Oil",0.02228,2
+"Rice, Salmon",0.02228,2
+"Avocado, Salmon",0.02212,2
+"Avocado, Chicken",0.02208,2
+"Biscuits, Sugar",0.02208,2
+"Tissue, Toothpaste",0.02192,2
+"Chicken, Lettuce",0.02192,2
+"Beef, Tomato",0.02184,2
+"Biscuits, Coffee",0.0218,2
+"Apple, Orange Juice",0.02168,2
+"Biscuits, Croissant",0.02164,2
+"Ketchup, Mustard",0.02164,2
+"Banana, Chocolate",0.0216,2
+"Nuts, Popcorn",0.0216,2
+"Beer, Nuts",0.02152,2
+"Beef, Mustard",0.02148,2
+"Cheese, Wine",0.02144,2
+"Coffee, Croissant",0.0214,2
+"Banana, Waffles",0.0214,2
+"Orange Juice, Yogurt",0.02136,2
+"Soap, Tissue",0.0212,2
+"Apple, Yogurt",0.02116,2
+"Chocolate, Waffles",0.02112,2
+"Beer, Popcorn",0.02108,2
+"Banana, Ice Cream",0.02108,2
+"Detergent, Toothpaste",0.02108,2
+"Olive Oil, Pasta",0.02084,2
+Grapes,0.02084,1
+"Flour, Sugar",0.02076,2
+"Detergent, Tissue",0.02076,2
+"Chips, Popcorn",0.02068,2
+"Soap, Toothpaste",0.02064,2
+"Biscuits, Tea",0.0206,2
+"Chocolate, Ice Cream",0.02052,2
+"Olive Oil, Tomato",0.02048,2
+"Detergent, Soap",0.02008,2
+"Beer, Chips",0.01984,2
+"Pasta, Tomato",0.01968,2
+"Ice Cream, Waffles",0.01952,2
+"Butter, Egg",0.01768,2
+"Bacon, Egg",0.01736,2
+"Bread, Egg",0.01732,2
+"Avocado, Soya Sauce",0.01708,2
+"Salmon, Soya Sauce",0.01688,2
+"Rice, Soya Sauce",0.01668,2
+"Grapes, Wine",0.01552,2
+"Bread, Grapes",0.01548,2
+"Cheese, Grapes",0.01544,2
+"Avocado, Lettuce, Rice",0.01524,3
+"Bacon, Bread, Butter",0.0152,3
+"Bread, Butter, Milk",0.01508,3
+"Avocado, Chicken, Rice",0.0148,3
+"Avocado, Rice, Salmon",0.01464,3
+"Chicken, Lettuce, Rice",0.01452,3
+"Biscuits, Croissant, Milk",0.01448,3
+"Milk, Sugar, Tea",0.01436,3
+"Biscuits, Milk, Sugar",0.01436,3
+"Butter, Milk, Sugar",0.01436,3
+"Butter, Flour, Milk",0.01428,3
+"Bread, Butter, Cheese",0.01428,3
+"Coffee, Croissant, Milk",0.01416,3
+"Soap, Tissue, Toothpaste",0.01404,3
+"Biscuits, Coffee, Milk",0.01404,3
+"Apple, Banana, Yogurt",0.014,3
+"Avocado, Chicken, Lettuce",0.01396,3
+"Apple, Banana, Orange Juice",0.01396,3
+"Bacon, Butter, Egg",0.01388,3
+"Detergent, Tissue, Toothpaste",0.01376,3
+"Bread, Cheese, Milk",0.01376,3
+"Bread, Butter, Egg",0.01376,3
+"Apple, Orange Juice, Yogurt",0.01372,3
+"Butter, Cheese, Milk",0.0136,3
+"Biscuits, Milk, Tea",0.0136,3
+"Banana, Orange Juice, Yogurt",0.01356,3
+"Bread, Cheese, Wine",0.01352,3
+"Detergent, Soap, Tissue",0.01348,3
+"Beef, Ketchup, Mustard",0.01344,3
+"Chips, Nuts, Popcorn",0.01344,3
+"Detergent, Soap, Toothpaste",0.0134,3
+"Biscuits, Coffee, Croissant",0.01336,3
+"Banana, Milk",0.01324,2
+"Bread, Ketchup, Mustard",0.01324,3
+"Beer, Nuts, Popcorn",0.0132,3
+"Beer, Chips, Nuts",0.01316,3
+"Flour, Milk, Sugar",0.01316,3
+"Beef, Olive Oil, Pasta",0.01312,3
+"Bacon, Bread, Egg",0.013,3
+"Beef, Olive Oil, Tomato",0.01296,3
+"Avocado, Salmon, Soya Sauce",0.01296,3
+"Beef, Bread, Mustard",0.01292,3
+"Rice, Salmon, Soya Sauce",0.01288,3
+"Beef, Bread, Ketchup",0.0128,3
+"Avocado, Rice, Soya Sauce",0.01276,3
+"Beef, Pasta, Tomato",0.01276,3
+"Beer, Chips, Popcorn",0.01268,3
+"Olive Oil, Pasta, Tomato",0.01264,3
+"Chocolate, Ice Cream, Waffles",0.01252,3
+"Butter, Flour, Sugar",0.01244,3
+"Beef, Milk",0.01244,2
+"Biscuits, Sugar, Tea",0.01244,3
+"Banana, Chocolate, Waffles",0.01244,3
+"Banana, Chocolate, Ice Cream",0.0124,3
+"Bread, Sugar",0.01208,2
+"Bread, Tissue",0.01204,2
+"Avocado, Milk",0.01204,2
+"Milk, Rice",0.012,2
+"Banana, Bread",0.01196,2
+"Milk, Tomato",0.01184,2
+"Banana, Ice Cream, Waffles",0.01184,3
+"Bread, Grapes, Wine",0.0118,3
+"Milk, Nuts",0.01176,2
+"Milk, Waffles",0.01172,2
+"Chocolate, Milk",0.01168,2
+"Detergent, Milk",0.01164,2
+"Bread, Croissant",0.01164,2
+"Biscuits, Bread",0.01156,2
+"Bread, Rice",0.01156,2
+"Avocado, Bread",0.01152,2
+"Bread, Coffee",0.01148,2
+"Avocado, Chicken, Lettuce, Rice",0.01148,4
+"Bread, Nuts",0.01144,2
+"Bread, Chicken",0.01144,2
+"Bread, Tomato",0.0114,2
+"Bread, Cheese, Grapes",0.0114,3
+"Chicken, Milk",0.0114,2
+"Baguette, Bread",0.01136,2
+"Cheese, Grapes, Wine",0.01136,3
+"Milk, Yogurt",0.01132,2
+"Milk, Tissue",0.01128,2
+"Bread, Waffles",0.01128,2
+"Bread, Yogurt",0.01124,2
+"Bread, Pasta",0.01124,2
+"Detergent, Soap, Tissue, Toothpaste",0.0112,4
+"Beef, Butter",0.0112,2
+"Bread, Orange Juice",0.0112,2
+"Apple, Banana, Orange Juice, Yogurt",0.01108,4
+"Bread, Chocolate",0.01104,2
+"Bacon, Bread, Butter, Egg",0.011,4
+"Apple, Butter",0.011,2
+"Milk, Wine",0.011,2
+"Bread, Ice Cream",0.01096,2
+"Apple, Bread",0.01096,2
+"Bread, Chips",0.01092,2
+"Bagel, Bread",0.01092,2
+"Bread, Olive Oil",0.01092,2
+"Bread, Flour",0.01092,2
+"Biscuits, Coffee, Croissant, Milk",0.01084,4
+"Lettuce, Milk",0.01084,2
+"Milk, Toothpaste",0.01076,2
+"Bread, Hot Sauce",0.01072,2
+"Bread, Cream",0.01072,2
+"Butter, Rice",0.01072,2
+"Milk, Salmon",0.01072,2
+"Milk, Pasta",0.01072,2
+"Chips, Milk",0.01068,2
+"Milk, Soap",0.01068,2
+"Ice Cream, Milk",0.01064,2
+"Beer, Bread",0.0106,2
+"Bread, Detergent",0.0106,2
+"Banana, Rice",0.0106,2
+"Avocado, Butter",0.01056,2
+"Beef, Rice",0.01056,2
+"Beer, Milk",0.01056,2
+"Bread, Frozen Pizza",0.01052,2
+"Banana, Butter",0.01052,2
+"Milk, Turkey",0.01052,2
+"Apple, Milk",0.01048,2
+"Milk, Olive Oil",0.01044,2
+"Bread, Soap",0.01044,2
+"Bread, Lettuce",0.01044,2
+"Bread, Popcorn",0.0104,2
+"Cheese, Sugar",0.0104,2
+"Beef, Bread, Ketchup, Mustard",0.01036,4
+"Milk, Muffin",0.01032,2
+"Avocado, Rice, Salmon, Soya Sauce",0.01032,4
+"Banana, Beef",0.01024,2
+"Bread, Tea",0.01024,2
+"Avocado, Cheese",0.01024,2
+"Bread, Frozen Veggies",0.01024,2
+"Butter, Chicken",0.01024,2
+"Beer, Chips, Nuts, Popcorn",0.0102,4
+"Pasta, Rice",0.0102,2
+"Butter, Nuts",0.01016,2
+"Hot Sauce, Milk",0.01008,2
+"Beef, Olive Oil, Pasta, Tomato",0.01008,4
+"Biscuits, Butter",0.01008,2
+"Bread, Toothpaste",0.01008,2
+"Butter, Tea",0.01004,2
+"Bread, Shampoo",0.01004,2
+"Baguette, Milk",0.01,2
+"Avocado, Beef",0.01,2
